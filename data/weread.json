@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-11-30T08:17:09Z",
+  "updatedAt": "2026-12-01T01:58:34Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -2672,446 +2672,13 @@
     ]
   },
   "monthly": {
-    "readTimes": {
-      "1793462400": 3407,
-      "1793548800": 845,
-      "1793635200": 6168,
-      "1793721600": 2215,
-      "1793808000": 4141,
-      "1793894400": 243,
-      "1794067200": 3182,
-      "1794153600": 2547,
-      "1794240000": 2014,
-      "1794499200": 4,
-      "1794585600": 413,
-      "1794844800": 597,
-      "1794931200": 533,
-      "1795017600": 682,
-      "1795104000": 693,
-      "1795190400": 1838,
-      "1795276800": 148,
-      "1795363200": 198,
-      "1795449600": 0,
-      "1795536000": 21
-    },
-    "readDays": 17,
-    "readLongest": [
-      {
-        "book": {
-          "bookId": "CB_0dOEYMEWMA2p77975h0Wk3Ku",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=ac442b73643425f30644f45594d45574d41327037373937356830576b334b75da5",
-          "readerLink": "https://weread.qq.com/web/reader/ac442b73643425f30644f45594d45574d41327037373937356830576b334b75da5",
-          "title": "The Let Them Theory",
-          "author": "Mel Robbins",
-          "cover": "https://res.weread.qq.com/wrepub/CB_7XfGfLGfbBi177775O0FD51r_parsecover",
-          "version": 722909748,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 134217761,
-          "finished": 1,
-          "free": 1,
-          "mcardDiscount": 0,
-          "ispub": 0,
-          "cpid": 0,
-          "publishTime": "",
-          "lastChapterIdx": 44,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 0,
-          "otherType": [
-            {
-              "type": "epub",
-              "showType": true,
-              "cht2sShowType": false,
-              "translateStatus": "open",
-              "translateDone": false
-            }
-          ],
-          "copyrightChapterUids": [],
-          "limitShareChat": 0,
-          "inStoreBookId": "3004680562",
-          "blockSaveImg": 0,
-          "language": "en-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "readTime": 15968,
-        "tags": [
-          "笔记最多",
-          "单日阅读最久"
-        ]
-      },
-      {
-        "book": {
-          "bookId": "CB_8WSAeaAbjA6w77875hFO56Xg",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=7fc42de3643425f38575341656141626a413677373738373568464f35365867e50",
-          "readerLink": "https://weread.qq.com/web/reader/7fc42de3643425f38575341656141626a413677373738373568464f35365867e50",
-          "title": "日常生活中的自我呈现",
-          "author": "[美] 欧文·戈夫曼",
-          "cover": "https://res.weread.qq.com/wrepub/CB_6gS75E74k1O077675W41k84v_parsecover",
-          "version": 1395936188,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 134217761,
-          "finished": 1,
-          "free": 1,
-          "mcardDiscount": 0,
-          "ispub": 0,
-          "cpid": 0,
-          "publishTime": "",
-          "lastChapterIdx": 37,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 0,
-          "copyrightChapterUids": [],
-          "hasKeyPoint": true,
-          "limitShareChat": 0,
-          "inStoreBookId": "3001479281",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "readTime": 7243,
-        "tags": []
-      },
-      {
-        "book": {
-          "bookId": "3300187091",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0a32050813abaf95g0113cc",
-          "readerLink": "https://weread.qq.com/web/reader/e0a32050813abaf95g0113cc",
-          "title": "贫穷的本质：我们为什么摆脱不了贫穷（全新增订版）",
-          "author": "[美]阿比吉特·班纳吉  [法]埃斯特·迪弗洛",
-          "translator": "景芳",
-          "intro": "他们曾被说成是白人的负担，是弱国劣政的牺牲者。 他们是最底层的10亿人，每天挣扎在贫困线之下。 数万亿美元的援助未能救他们于水火，他们，依然深陷贫穷的陷阱，前路不明…… 他们为什么会贫穷？ 为什么他们吃不饱饭还要买电视？为什么他们的孩子即使上了学也不爱学习？为什么他们放着 免费的健康服务不去享受，却要自己花钱买药？为什么他们能创业却难以守业？为什么大多数人认为 小额信贷、穷人银行没什么效用？15年来，为了弄清为什么会贫穷，贫穷又会导致哪些特定问题，从而不断让穷人陷入无法逃离“贫穷陷阱”的怪圈，两位作者深入五大洲多个国家的穷人世界，调查贫困人群最集中的18个国家和地区，从穷人的日常生活、教育、健康、创业、援助等多个方面，探寻贫穷真正的根源。 同时，本书也对关于贫穷的一些流行观点进行了反思，比如援助越多穷人的依赖性越强、外部援助不起作用等等。他们指出，多年来的扶贫政策大都以失败告终，原因就在于人们对于贫穷的理解不够深刻，好钢没有用在刀刃上。他们通过大量的实例，提出了一些实用性较强的建议，寻找那些经得起检验的扶贫方案，为政策制定者、慈善家、政治家及所有希望天下脱贫的人提供了重要指导。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/86/cpplatform_tpwc2cvkdspkkb5bjpe66r/s_cpplatform_tpwc2cvkdspkkb5bjpe66r1766029213.jpg",
-          "version": 1359265645,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 1048577,
-          "finished": 1,
-          "maxFreeChapter": 5,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 5,
-            "maxfreeChapterUid": 5,
-            "maxfreeChapterRatio": 57
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": 4525313,
-          "publishTime": "2025-11-01 00:00:00",
-          "lastChapterIdx": 21,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 4830,
-          "copyrightChapterUids": [
-            2
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "readTime": 4690,
-        "tags": []
-      },
-      {
-        "book": {
-          "bookId": "3300167144",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=fbc32750813aba7cag014134",
-          "readerLink": "https://weread.qq.com/web/reader/fbc32750813aba7cag014134",
-          "title": "菜单上的春天（轻经典）",
-          "author": "[美]欧·亨利",
-          "translator": "王楫 康明强",
-          "intro": "本文选自欧·亨利短篇小说集。在纽约的失业打字员萨拉，靠为餐馆打印菜单维生。当她在食材清单上看到“蒲公英”这个词时，瞬间泪流满面——因为这曾是她乡下恋人为她编订婚花环的野花。\r\n欧·亨利以他标志性的温情与巧思，编织了一个都市求生中的浪漫奇迹。当一份普通的菜单，因一个思念造成的打字“错误”，竟成了连接两个世界的密信。原来春天从未遗忘这座城市，它借最卑微的蒲公英，悄悄捎来了爱的消息。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/62/cpplatform_t6we3krt7z4tumsmqjzzfq/s_cpplatform_t6we3krt7z4tumsmqjzzfq1759043823.jpg",
-          "version": 1393313739,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 4097,
-          "finished": 1,
-          "maxFreeChapter": 3,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 3,
-            "maxfreeChapterUid": 5,
-            "maxfreeChapterRatio": 1
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": 1000000121,
-          "publishTime": "2025-10-06 00:00:00",
-          "lastChapterIdx": 3,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 990,
-          "copyrightChapterUids": [
-            4
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "readTime": 1199,
-        "tags": []
-      },
-      {
-        "book": {
-          "bookId": "35523642",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=c3b32bb0721e0c3ac3bc5f6",
-          "readerLink": "https://weread.qq.com/web/reader/c3b32bb0721e0c3ac3bc5f6",
-          "title": "丰饶之海（第一卷）：春雪",
-          "author": "[日]三岛由纪夫",
-          "translator": "陈德文",
-          "intro": "《丰饶之海》系列第一部。侯爵家庭出身的清显没有勇气接受伯爵女儿聪子的求婚，在聪子被皇上敕许给洞院宫三王子治典提亲后，他们通过老仆蓼科保持联系。聪子有了孕，其父怕事情败露，让女儿去奈良月修寺躲风。聪子却在月修寺削发为尼。清显在友人帮助下，去月修寺会见聪子，遭聪子拒绝，回到东京次日，心力交瘁，离开了人世。川端康成称赞它是“现代的《源氏物语》”。",
-          "cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/642/35523642/s_35523642.jpg",
-          "version": 2070483647,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 4097,
-          "finished": 1,
-          "maxFreeChapter": 7,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 7,
-            "maxfreeChapterUid": 64,
-            "maxfreeChapterRatio": 32
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": -2571052,
-          "publishTime": "2018-10-15 00:00:00",
-          "lastChapterIdx": 58,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 3000,
-          "copyrightChapterUids": [
-            59
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "readTime": 413,
-        "tags": []
-      },
-      {
-        "book": {
-          "bookId": "3300140838",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=5a332100813ab9d83g018139",
-          "readerLink": "https://weread.qq.com/web/reader/5a332100813ab9d83g018139",
-          "title": "创意行为：存在即答案",
-          "author": "[美]里克·鲁宾",
-          "translator": "重轻",
-          "intro": "※ 荣登《纽约时报》2023年畅销书榜 首！亚马逊2023年创意类销量第 一图书，全网期待中文版！ ※ 一手打造阿黛尔、侃爷、Jay-Z、Lana Del Rey等畅销专辑的美国传奇音乐教父里克·鲁宾 「九座格莱美奖杯得主，首度公开创意底层逻辑！」一本关于“创意来源”的答案之书，却不止于此。 ※ 人气音乐漫谈播客「不在场」主理人 重轻 倾情翻译，知名播客品牌「日谈公园」真诚推荐，创意领域博主“自来水”式力荐！ ※ 给所有深夜改稿/写歌/设计/策划的人——当灵感罢工时怎么办？里克·鲁宾用40年的创意经验，治好你的创作内耗。 78篇哲学思考分享艺术家的创意智慧，为突破创造力瓶颈提供有用的思考框架。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/46/cpplatform_bpydeflrt9d2xtkdsjzqqj/s_cpplatform_bpydeflrt9d2xtkdsjzqqj1744601841.jpg",
-          "version": 1935243306,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 1048577,
-          "finished": 1,
-          "maxFreeChapter": 14,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 14,
-            "maxfreeChapterUid": 14,
-            "maxfreeChapterRatio": 36
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": 4525313,
-          "publishTime": "2025-03-01 00:00:00",
-          "lastChapterIdx": 82,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 6160,
-          "copyrightChapterUids": [
-            2
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "readTime": 300,
-        "tags": []
-      }
-    ],
-    "preferCategory": [
-      {
-        "categoryId": 1100000,
-        "categoryTitle": "经济理财",
-        "parentCategoryId": 1100000,
-        "parentCategoryTitle": "经济理财",
-        "val": 100,
-        "readingTime": 4711,
-        "readingCount": 1,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 300000,
-        "categoryTitle": "文学",
-        "parentCategoryId": 300000,
-        "parentCategoryTitle": "文学",
-        "val": 34,
-        "readingTime": 1612,
-        "readingCount": 2,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 100002,
-        "categoryTitle": "情感小说",
-        "parentCategoryId": 100000,
-        "parentCategoryTitle": "精品小说",
-        "val": 25,
-        "readingTime": 1199,
-        "readingCount": 1,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 100001,
-        "categoryTitle": "社会小说",
-        "parentCategoryId": 100000,
-        "parentCategoryTitle": "精品小说",
-        "val": 8,
-        "readingTime": 413,
-        "readingCount": 1,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 1000000,
-        "categoryTitle": "个人成长",
-        "parentCategoryId": 1000000,
-        "parentCategoryTitle": "个人成长",
-        "val": 6,
-        "readingTime": 300,
-        "readingCount": 1,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 200000,
-        "categoryTitle": "历史",
-        "parentCategoryId": 200000,
-        "parentCategoryTitle": "历史",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 900000,
-        "categoryTitle": "社会文化",
-        "parentCategoryId": 900000,
-        "parentCategoryTitle": "社会文化",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 600000,
-        "categoryTitle": "哲学宗教",
-        "parentCategoryId": 600000,
-        "parentCategoryTitle": "哲学宗教",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      }
-    ],
-    "preferCategoryWord": "偏好阅读经济理财",
-    "readStat": [
-      {
-        "stat": "读过",
-        "counts": "5本",
-        "scheme": "weread://rctView?bundleName=readingRecord&moduleName=RNReadingRecordPage&underneathNavigationBar=1&hideNavigationBar=1&listType=1&style=0&initTabIndex=0"
-      },
-      {
-        "stat": "读完",
-        "counts": "3本",
-        "scheme": "weread://subscribedBooks?selectTab=0&selectChildrenTab=3"
-      },
-      {
-        "stat": "阅读",
-        "counts": "17天",
-        "scheme": "weread://dataCenter?showSummary=1"
-      },
-      {
-        "stat": "笔记",
-        "counts": "74条",
-        "scheme": "weread://note?rn=1"
-      }
-    ],
+    "readTimes": {},
+    "readDays": 0,
     "registTime": 1645667800,
-    "compare": 0.6898451605843409,
-    "dayAverageReadTime": 996,
-    "baseTime": 1793462400,
-    "totalReadTime": 29889,
+    "compare": -1.0,
+    "dayAverageReadTime": 0,
+    "baseTime": 1796054400,
+    "totalReadTime": 0,
     "preferBooks": [
       {
         "type": 13,
@@ -3127,55 +2694,7 @@
       },
       {
         "type": 5,
-        "title": "思考最多",
-        "bookInfo": {
-          "bookId": "CB_0dOEYMEWMA2p77975h0Wk3Ku",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=ac442b73643425f30644f45594d45574d41327037373937356830576b334b75da5",
-          "readerLink": "https://weread.qq.com/web/reader/ac442b73643425f30644f45594d45574d41327037373937356830576b334b75da5",
-          "title": "The Let Them Theory",
-          "author": "Mel Robbins",
-          "cover": "https://res.weread.qq.com/wrepub/CB_7XfGfLGfbBi177775O0FD51r_parsecover",
-          "version": 722909748,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 134217761,
-          "finished": 1,
-          "free": 1,
-          "mcardDiscount": 0,
-          "ispub": 0,
-          "cpid": 0,
-          "publishTime": "",
-          "lastChapterIdx": 44,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 0,
-          "otherType": [
-            {
-              "type": "epub",
-              "showType": true,
-              "cht2sShowType": false,
-              "translateStatus": "open",
-              "translateDone": false
-            }
-          ],
-          "copyrightChapterUids": [],
-          "limitShareChat": 0,
-          "inStoreBookId": "3004680562",
-          "blockSaveImg": 0,
-          "language": "en-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "reason": "笔记最多"
+        "title": "思考最多"
       },
       {
         "type": 3,
@@ -3187,109 +2706,11 @@
       },
       {
         "type": 7,
-        "title": "第一本阅读",
-        "bookInfo": {
-          "bookId": "3300167144",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=fbc32750813aba7cag014134",
-          "readerLink": "https://weread.qq.com/web/reader/fbc32750813aba7cag014134",
-          "title": "菜单上的春天（轻经典）",
-          "author": "[美]欧·亨利",
-          "translator": "王楫 康明强",
-          "intro": "本文选自欧·亨利短篇小说集。在纽约的失业打字员萨拉，靠为餐馆打印菜单维生。当她在食材清单上看到“蒲公英”这个词时，瞬间泪流满面——因为这曾是她乡下恋人为她编订婚花环的野花。\r\n欧·亨利以他标志性的温情与巧思，编织了一个都市求生中的浪漫奇迹。当一份普通的菜单，因一个思念造成的打字“错误”，竟成了连接两个世界的密信。原来春天从未遗忘这座城市，它借最卑微的蒲公英，悄悄捎来了爱的消息。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/62/cpplatform_t6we3krt7z4tumsmqjzzfq/s_cpplatform_t6we3krt7z4tumsmqjzzfq1759043823.jpg",
-          "version": 1393313739,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 4097,
-          "finished": 1,
-          "maxFreeChapter": 3,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 3,
-            "maxfreeChapterUid": 5,
-            "maxfreeChapterRatio": 1
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": 1000000121,
-          "publishTime": "2025-10-06 00:00:00",
-          "lastChapterIdx": 3,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 990,
-          "copyrightChapterUids": [
-            4
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "reason": "2026/11/10/阅读"
+        "title": "第一本阅读"
       },
       {
         "type": 6,
-        "title": "最爱经济理财",
-        "bookInfo": {
-          "bookId": "3300187091",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0a32050813abaf95g0113cc",
-          "readerLink": "https://weread.qq.com/web/reader/e0a32050813abaf95g0113cc",
-          "title": "贫穷的本质：我们为什么摆脱不了贫穷（全新增订版）",
-          "author": "[美]阿比吉特·班纳吉  [法]埃斯特·迪弗洛",
-          "translator": "景芳",
-          "intro": "他们曾被说成是白人的负担，是弱国劣政的牺牲者。 他们是最底层的10亿人，每天挣扎在贫困线之下。 数万亿美元的援助未能救他们于水火，他们，依然深陷贫穷的陷阱，前路不明…… 他们为什么会贫穷？ 为什么他们吃不饱饭还要买电视？为什么他们的孩子即使上了学也不爱学习？为什么他们放着 免费的健康服务不去享受，却要自己花钱买药？为什么他们能创业却难以守业？为什么大多数人认为 小额信贷、穷人银行没什么效用？15年来，为了弄清为什么会贫穷，贫穷又会导致哪些特定问题，从而不断让穷人陷入无法逃离“贫穷陷阱”的怪圈，两位作者深入五大洲多个国家的穷人世界，调查贫困人群最集中的18个国家和地区，从穷人的日常生活、教育、健康、创业、援助等多个方面，探寻贫穷真正的根源。 同时，本书也对关于贫穷的一些流行观点进行了反思，比如援助越多穷人的依赖性越强、外部援助不起作用等等。他们指出，多年来的扶贫政策大都以失败告终，原因就在于人们对于贫穷的理解不够深刻，好钢没有用在刀刃上。他们通过大量的实例，提出了一些实用性较强的建议，寻找那些经得起检验的扶贫方案，为政策制定者、慈善家、政治家及所有希望天下脱贫的人提供了重要指导。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/86/cpplatform_tpwc2cvkdspkkb5bjpe66r/s_cpplatform_tpwc2cvkdspkkb5bjpe66r1766029213.jpg",
-          "version": 1359265645,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 1048577,
-          "finished": 1,
-          "maxFreeChapter": 5,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 5,
-            "maxfreeChapterUid": 5,
-            "maxfreeChapterRatio": 57
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": 4525313,
-          "publishTime": "2025-11-01 00:00:00",
-          "lastChapterIdx": 21,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 4830,
-          "copyrightChapterUids": [
-            2
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "reason": "阅读了1小时"
+        "title": "最爱品类"
       },
       {
         "type": 2,
@@ -3309,28 +2730,18 @@
       }
     ],
     "shareInfo": {
-      "title": "超过半数的日子\n都在读书",
+      "title": "",
       "subTitle": "",
-      "totalReadingDay": 17,
-      "hadReadingCount": 5,
-      "finishReadingCount": 3,
-      "hadReadingBookIds": [
-        "3300167144",
-        "3300187091",
-        "35523642",
-        "CB_0dOEYMEWMA2p77975h0Wk3Ku",
-        "CB_8WSAeaAbjA6w77875hFO56Xg"
-      ],
+      "totalReadingDay": 0,
+      "hadReadingCount": 0,
+      "finishReadingCount": 0,
+      "hadReadingBookIds": [],
       "hadReadingAlbumIds": [],
-      "finishReadingBookIds": [
-        "3300167144",
-        "CB_0dOEYMEWMA2p77975h0Wk3Ku",
-        "CB_8WSAeaAbjA6w77875hFO56Xg"
-      ],
+      "finishReadingBookIds": [],
       "finishReadingAlbumIds": [],
-      "finishReadingWordCount": 4500,
-      "readingWordCount": 4500,
-      "notesCount": 74,
+      "finishReadingWordCount": 0,
+      "readingWordCount": 0,
+      "notesCount": 0,
       "readOverView": []
     },
     "readRecordsWord": "书籍分布",
@@ -4198,7 +3609,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5098218,
+        "users": 5099376,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -4215,7 +3626,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6274428,
+        "users": 6275740,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -4232,7 +3643,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12053134,
+        "users": 12054852,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4633,7 +4044,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8623人读过"
+        "reason": "仅有8632人读过"
       },
       {
         "type": 8,
@@ -7744,7 +7155,7 @@
         }
       ],
       "registTime": 1645667800,
-      "dayAverageReadTime": 552,
+      "dayAverageReadTime": 550,
       "baseTime": 1767196800,
       "totalReadTime": 184419,
       "preferBooks": [
