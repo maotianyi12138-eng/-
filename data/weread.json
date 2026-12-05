@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-04T20:48:23Z",
+  "updatedAt": "2026-12-05T07:43:00Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -3634,7 +3634,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5103975,
+        "users": 5104418,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3651,7 +3651,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6281124,
+        "users": 6281609,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3668,7 +3668,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12061363,
+        "users": 12061979,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4069,7 +4069,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8718人读过"
+        "reason": "仅有8724人读过"
       },
       {
         "type": 8,
