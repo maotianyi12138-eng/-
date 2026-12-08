@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-07T08:04:05Z",
+  "updatedAt": "2026-12-08T01:58:25Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -80,7 +80,7 @@
         "finishReading": 0,
         "readUpdateTime": 1792530014,
         "secret": 0,
-        "updateTime": 1789017454
+        "updateTime": 1796641259
       },
       {
         "bookId": "3300200121",
@@ -890,7 +890,7 @@
         "finishReading": 0,
         "readUpdateTime": 1792530014,
         "secret": 0,
-        "updateTime": 1789017454
+        "updateTime": 1796641259
       },
       {
         "bookId": "3300200141",
@@ -2700,8 +2700,8 @@
       }
     ],
     "registTime": 1645667800,
-    "compare": -0.9665906711977172,
-    "dayAverageReadTime": 33,
+    "compare": -0.9707668372980026,
+    "dayAverageReadTime": 29,
     "baseTime": 1796054400,
     "totalReadTime": 233,
     "preferBooks": [
@@ -3634,7 +3634,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5107071,
+        "users": 5107969,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3651,7 +3651,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6284784,
+        "users": 6285773,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3668,7 +3668,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12065709,
+        "users": 12066909,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4069,7 +4069,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8763人读过"
+        "reason": "仅有8774人读过"
       },
       {
         "type": 8,
@@ -7180,7 +7180,7 @@
         }
       ],
       "registTime": 1645667800,
-      "dayAverageReadTime": 541,
+      "dayAverageReadTime": 539,
       "baseTime": 1767196800,
       "totalReadTime": 184652,
       "preferBooks": [
@@ -11826,7 +11826,7 @@
         "chapters": [],
         "book": {
           "bookId": "23437971",
-          "version": 986747274,
+          "version": 472192113,
           "format": "epub",
           "soldout": 0,
           "bookStatus": 1,
