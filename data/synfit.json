@@ -1,10 +1,29 @@
 {
   "status": "ready",
   "normalizationVersion": 3,
-  "updatedAt": "2026-12-07T11:48:17.469Z",
+  "updatedAt": "2026-12-08T13:28:02.963Z",
   "privacy": "Public summary only. API keys, notes, heart-rate data and source identifiers are excluded.",
   "training": {
     "sessions": [
+      {
+        "date": "2026-12-07",
+        "title": "胸（宽）二头 别弹胸",
+        "start": 1796651476667,
+        "durationMinutes": 18,
+        "setCount": 4,
+        "volumeKg": 1520,
+        "calories": 0,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "杠铃卧推",
+            "setCount": 4,
+            "totalReps": 32,
+            "volumeKg": 1520,
+            "maxWeightKg": 50
+          }
+        ]
+      },
       {
         "date": "2026-11-08",
         "title": "Hyrox专项",
@@ -18453,7 +18472,7 @@
     ],
     "range": {
       "from": "2025-08-07",
-      "to": "2026-11-08"
+      "to": "2026-12-07"
     }
   },
   "body": {
