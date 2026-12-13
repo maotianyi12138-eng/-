@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-13T04:23:01Z",
+  "updatedAt": "2026-12-13T21:30:43Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -40,7 +40,7 @@
         "updateTime": 1766033832,
         "cover": "https://cdn.weread.qq.com/weread/cover/86/cpplatform_tpwc2cvkdspkkb5bjpe66r/t6_cpplatform_tpwc2cvkdspkkb5bjpe66r1766029213.jpg",
         "finishReading": 0,
-        "readUpdateTime": 1796220175,
+        "readUpdateTime": 1797170726,
         "secret": 0,
         "category": "经济理财-财经"
       },
@@ -329,7 +329,7 @@
         "lastNoteSort": 1796219732,
         "updateTime": 1766033832,
         "finishReading": 0,
-        "readUpdateTime": 1796220175,
+        "readUpdateTime": 1797170726,
         "secret": 0,
         "category": "经济理财-财经"
       },
@@ -2672,10 +2672,17 @@
   },
   "monthly": {
     "readTimes": {
-      "1796054400": 0,
-      "1796140800": 233
+      "1796140800": 245,
+      "1796572800": 0,
+      "1796659200": 0,
+      "1796745600": 0,
+      "1796832000": 0,
+      "1796918400": 0,
+      "1797004800": 0,
+      "1797091200": 1
     },
     "readDays": 1,
+    "readLongest": [],
     "readStat": [
       {
         "stat": "读过",
@@ -2699,10 +2706,10 @@
       }
     ],
     "registTime": 1645667800,
-    "compare": -0.9820103614141557,
+    "compare": -0.9823633156966488,
     "dayAverageReadTime": 17,
     "baseTime": 1796054400,
-    "totalReadTime": 233,
+    "totalReadTime": 246,
     "preferBooks": [
       {
         "type": 13,
@@ -2781,7 +2788,7 @@
       "1672502400": 0,
       "1704038400": 0,
       "1735660800": 0,
-      "1767196800": 184652
+      "1767196800": 184665
     },
     "readDays": 121,
     "readLongest": [
@@ -3324,7 +3331,7 @@
         "parentCategoryId": 1100000,
         "parentCategoryTitle": "经济理财",
         "val": 30,
-        "readingTime": 23086,
+        "readingTime": 23099,
         "readingCount": 2,
         "categoryType": 0
       },
@@ -3398,7 +3405,7 @@
       21244,
       9506,
       15147,
-      8078,
+      8091,
       18799,
       20626,
       13947,
@@ -3633,7 +3640,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5113601,
+        "users": 5114628,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3650,7 +3657,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6292445,
+        "users": 6293586,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3667,7 +3674,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12074871,
+        "users": 12076287,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -3682,7 +3689,7 @@
     "registTime": 1645667800,
     "readDistributionWord": "点评分布",
     "baseTime": 0,
-    "totalReadTime": 184665,
+    "totalReadTime": 184678,
     "preferBooks": [
       {
         "type": 13,
@@ -4068,7 +4075,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8882人读过"
+        "reason": "仅有8895人读过"
       },
       {
         "type": 8,
@@ -5995,7 +6002,7 @@
         "1788192000": 28953,
         "1790784000": 18277,
         "1793462400": 29889,
-        "1796054400": 233
+        "1796054400": 246
       },
       "readDays": 119,
       "dailyReadTimes": {
@@ -6334,7 +6341,7 @@
         "1795881600": 0,
         "1795968000": 0,
         "1796054400": 0,
-        "1796140800": 233,
+        "1796140800": 245,
         "1796227200": 0,
         "1796313600": 0,
         "1796400000": 0,
@@ -6345,7 +6352,7 @@
         "1796832000": 0,
         "1796918400": 0,
         "1797004800": 0,
-        "1797091200": 0,
+        "1797091200": 1,
         "1797177600": 0,
         "1797264000": 0,
         "1797350400": 0,
@@ -6905,7 +6912,7 @@
           "parentCategoryId": 1100000,
           "parentCategoryTitle": "经济理财",
           "val": 30,
-          "readingTime": 23086,
+          "readingTime": 23099,
           "readingCount": 2,
           "categoryType": 0
         },
@@ -7179,9 +7186,9 @@
         }
       ],
       "registTime": 1645667800,
-      "dayAverageReadTime": 532,
+      "dayAverageReadTime": 530,
       "baseTime": 1767196800,
-      "totalReadTime": 184652,
+      "totalReadTime": 184665,
       "preferBooks": [
         {
           "type": 13,
