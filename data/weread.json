@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-12T09:31:18Z",
+  "updatedAt": "2026-12-13T04:23:01Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -296,9 +296,9 @@
         "finished": 1,
         "maxFreeChapter": 5,
         "maxFreeInfo": {
-          "maxfreeChapterIdx": 5,
-          "maxfreeChapterUid": 5,
-          "maxfreeChapterRatio": 57
+          "maxFreeChapterIdx": 5,
+          "maxFreeChapterUid": 5,
+          "maxFreeChapterRatio": 57
         },
         "free": 0,
         "mcardDiscount": 0,
@@ -327,7 +327,6 @@
         "readingProgress": 30,
         "markedStatus": 2,
         "lastNoteSort": 1796219732,
-        "intro": "他们曾被说成是白人的负担，是弱国劣政的牺牲者。 他们是最底层的10亿人，每天挣扎在贫困线之下。 数万亿美元的援助未能救他们于水火，他们，依然深陷贫穷的陷阱，前路不明…… 他们为什么会贫穷？ 为什么他们吃不饱饭还要买电视？为什么他们的孩子即使上了学也不爱学习？为什么他们放着 免费的健康服务不去享受，却要自己花钱买药？为什么他们能创业却难以守业？为什么大多数人认为 小额信贷、穷人银行没什么效用？15年来，为了弄清为什么会贫穷，贫穷又会导致哪些特定问题，从而不断让穷人陷入无法逃离“贫穷陷阱”的怪圈，两位作者深入五大洲多个国家的穷人世界，调查贫困人群最集中的18个国家和地区，从穷人的日常生活、教育、健康、创业、援助等多个方面，探寻贫穷真正的根源。 同时，本书也对关于贫穷的一些流行观点进行了反思，比如援助越多穷人的依赖性越强、外部援助不起作用等等。他们指出，多年来的扶贫政策大都以失败告终，原因就在于人们对于贫穷的理解不够深刻，好钢没有用在刀刃上。他们通过大量的实例，提出了一些实用性较强的建议，寻找那些经得起检验的扶贫方案，为政策制定者、慈善家、政治家及所有希望天下脱贫的人提供了重要指导。",
         "updateTime": 1766033832,
         "finishReading": 0,
         "readUpdateTime": 1796220175,
@@ -2700,8 +2699,8 @@
       }
     ],
     "registTime": 1645667800,
-    "compare": -0.9805112248653348,
-    "dayAverageReadTime": 19,
+    "compare": -0.9820103614141557,
+    "dayAverageReadTime": 17,
     "baseTime": 1796054400,
     "totalReadTime": 233,
     "preferBooks": [
@@ -3634,7 +3633,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5112745,
+        "users": 5113601,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3651,7 +3650,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6291502,
+        "users": 6292445,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3668,7 +3667,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12073666,
+        "users": 12074871,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -3693,44 +3692,44 @@
         "type": 1,
         "title": "近期偏爱",
         "bookInfo": {
-          "bookId": "3300187091",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0a32050813abaf95g0113cc",
-          "readerLink": "https://weread.qq.com/web/reader/e0a32050813abaf95g0113cc",
-          "title": "贫穷的本质：我们为什么摆脱不了贫穷（全新增订版）",
-          "author": "[美]阿比吉特·班纳吉  [法]埃斯特·迪弗洛",
-          "translator": "景芳",
-          "intro": "他们曾被说成是白人的负担，是弱国劣政的牺牲者。 他们是最底层的10亿人，每天挣扎在贫困线之下。 数万亿美元的援助未能救他们于水火，他们，依然深陷贫穷的陷阱，前路不明…… 他们为什么会贫穷？ 为什么他们吃不饱饭还要买电视？为什么他们的孩子即使上了学也不爱学习？为什么他们放着 免费的健康服务不去享受，却要自己花钱买药？为什么他们能创业却难以守业？为什么大多数人认为 小额信贷、穷人银行没什么效用？15年来，为了弄清为什么会贫穷，贫穷又会导致哪些特定问题，从而不断让穷人陷入无法逃离“贫穷陷阱”的怪圈，两位作者深入五大洲多个国家的穷人世界，调查贫困人群最集中的18个国家和地区，从穷人的日常生活、教育、健康、创业、援助等多个方面，探寻贫穷真正的根源。 同时，本书也对关于贫穷的一些流行观点进行了反思，比如援助越多穷人的依赖性越强、外部援助不起作用等等。他们指出，多年来的扶贫政策大都以失败告终，原因就在于人们对于贫穷的理解不够深刻，好钢没有用在刀刃上。他们通过大量的实例，提出了一些实用性较强的建议，寻找那些经得起检验的扶贫方案，为政策制定者、慈善家、政治家及所有希望天下脱贫的人提供了重要指导。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/86/cpplatform_tpwc2cvkdspkkb5bjpe66r/s_cpplatform_tpwc2cvkdspkkb5bjpe66r1766029213.jpg",
-          "version": 1359265645,
+          "bookId": "35523636",
+          "deepLink": "https://weread.qq.com/book-detail?type=1&v=ffa32310721e0c34ffaa68b",
+          "readerLink": "https://weread.qq.com/web/reader/ffa32310721e0c34ffaa68b",
+          "title": "丰饶之海（第二卷）：奔马",
+          "author": "[日]三岛由纪夫",
+          "translator": "陈德文",
+          "intro": "《丰饶之海》四部曲的第二部。在清显去世的十八年后，昭和七年本多繁邦满年满三十八岁，已经当上大阪控诉院法官。他在三轮山的三光瀑布遇到了由清显转生的饭沼勋，这时的阿勋深受《神风连史话》的影响，义无反顾地效忠已趋衰落的皇室，准备谋刺杀当时财经界的领袖，本多曾写了一封长信给勋，告诉他“《神风连史话》是一个已经结束的悲剧。”",
+          "cover": "https://cdn.weread.qq.com/weread/cover/9/YueWen_35523636/s_YueWen_35523636.jpg",
+          "version": 806370423,
           "format": "epub",
           "type": 0,
           "soldout": 0,
           "bookStatus": 1,
           "payType": 1048577,
           "finished": 1,
-          "maxFreeChapter": 5,
+          "maxFreeChapter": 8,
           "maxFreeInfo": {
-            "maxfreeChapterIdx": 5,
-            "maxfreeChapterUid": 5,
-            "maxfreeChapterRatio": 57
+            "maxfreeChapterIdx": 8,
+            "maxfreeChapterUid": 50,
+            "maxfreeChapterRatio": 20
           },
           "free": 0,
           "mcardDiscount": 0,
           "ispub": 1,
           "extra_type": 5,
-          "cpid": 4525313,
-          "publishTime": "2025-11-01 00:00:00",
-          "lastChapterIdx": 21,
+          "cpid": -2571052,
+          "publishTime": "2018-09-18 00:00:00",
+          "lastChapterIdx": 43,
           "paperBook": {
             "skuId": ""
           },
-          "centPrice": 4830,
+          "centPrice": 3000,
           "copyrightChapterUids": [
-            2
+            44
           ],
           "inStoreBookId": "",
           "blockSaveImg": 0,
-          "language": "zh-wr",
+          "language": "zh",
           "isTraditionalChinese": false,
           "hideUpdateTime": false,
           "isEPUBComics": 0,
@@ -3740,7 +3739,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "最近阅读1小时"
+        "reason": "最近阅读2小时"
       },
       {
         "type": 0,
@@ -4069,7 +4068,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8869人读过"
+        "reason": "仅有8882人读过"
       },
       {
         "type": 8,
@@ -7180,7 +7179,7 @@
         }
       ],
       "registTime": 1645667800,
-      "dayAverageReadTime": 533,
+      "dayAverageReadTime": 532,
       "baseTime": 1767196800,
       "totalReadTime": 184652,
       "preferBooks": [
