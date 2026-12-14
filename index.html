@@ -879,7 +879,7 @@
                     ${myThoughts.map((t, i) => `
                         <article class="thought-card" id="thought-${i}" role="button" tabindex="0" aria-expanded="false" onclick="toggleThought(${i})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleThought(${i})}">
                             <span class="thought-date en-main text-[9px] opacity-30 mb-4">${escapeHtml(t.date)}</span>
-                            <p class="thought-text">${escapeHtml(t.zh)}</p>
+                            <p class="thought-text">${escapeHtml(t.zh).replace(/^\*\*(.+?)\*\*$/gm, '<strong>$1</strong>')}</p>
                             ${renderThoughtImages(t)}
                             <span class="thought-expand-hint">展开 / OPEN</span>
                         </article>`).join('')}
