@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-16T08:31:52Z",
+  "updatedAt": "2026-12-16T21:01:51Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -262,7 +262,13 @@
         "secret": 0,
         "category": "哲学宗教-西方哲学"
       }
-    ]
+    ],
+    "upgrade_info": {
+      "latest_version": "1.0.7",
+      "current_version": "1.0.6",
+      "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+      "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+    }
   },
   "history": {
     "books": [
@@ -2840,8 +2846,8 @@
       }
     ],
     "registTime": 1645667800,
-    "compare": -0.8557161497540902,
-    "dayAverageReadTime": 143,
+    "compare": -0.864203435062673,
+    "dayAverageReadTime": 135,
     "baseTime": 1796054400,
     "totalReadTime": 2300,
     "preferBooks": [
@@ -2961,7 +2967,13 @@
       "readOverView": []
     },
     "readRecordsWord": "书籍分布",
-    "readDistributionWord": "点评分布"
+    "readDistributionWord": "点评分布",
+    "upgrade_info": {
+      "latest_version": "1.0.7",
+      "current_version": "1.0.6",
+      "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+      "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+    }
   },
   "overall": {
     "readTimes": {
@@ -3825,7 +3837,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5117718,
+        "users": 5118275,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3842,7 +3854,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6297242,
+        "users": 6297869,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3859,7 +3871,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12080722,
+        "users": 12081527,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4260,7 +4272,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8937人读过"
+        "reason": "仅有8953人读过"
       },
       {
         "type": 8,
@@ -4326,7 +4338,13 @@
         }
       ]
     },
-    "readRecordsWord": "书籍分布"
+    "readRecordsWord": "书籍分布",
+    "upgrade_info": {
+      "latest_version": "1.0.7",
+      "current_version": "1.0.6",
+      "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+      "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+    }
   },
   "annualReports": [
     {
@@ -4804,7 +4822,13 @@
         "notesCount": 0,
         "readOverView": []
       },
-      "readRecordsWord": "书籍分布"
+      "readRecordsWord": "书籍分布",
+      "upgrade_info": {
+        "latest_version": "1.0.7",
+        "current_version": "1.0.6",
+        "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+        "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+      }
     },
     {
       "readTimes": {
@@ -5261,7 +5285,13 @@
           "title": "总有一天读完"
         }
       ],
-      "preferTimeWord": "偏好阅读时间"
+      "preferTimeWord": "偏好阅读时间",
+      "upgrade_info": {
+        "latest_version": "1.0.7",
+        "current_version": "1.0.6",
+        "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+        "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+      }
     },
     {
       "readTimes": {
@@ -5717,7 +5747,13 @@
         "readOverView": []
       },
       "readRecordsWord": "书籍分布",
-      "readDistributionWord": "点评分布"
+      "readDistributionWord": "点评分布",
+      "upgrade_info": {
+        "latest_version": "1.0.7",
+        "current_version": "1.0.6",
+        "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+        "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+      }
     },
     {
       "readTimes": {
@@ -6172,7 +6208,13 @@
         "notesCount": 0,
         "readOverView": []
       },
-      "readRecordsWord": "书籍分布"
+      "readRecordsWord": "书籍分布",
+      "upgrade_info": {
+        "latest_version": "1.0.7",
+        "current_version": "1.0.6",
+        "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+        "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+      }
     },
     {
       "readTimes": {
@@ -7371,7 +7413,7 @@
         }
       ],
       "registTime": 1645667800,
-      "dayAverageReadTime": 533,
+      "dayAverageReadTime": 531,
       "baseTime": 1767196800,
       "totalReadTime": 186719,
       "preferBooks": [
@@ -7630,7 +7672,13 @@
         ]
       },
       "readRecordsWord": "书籍分布",
-      "readDistributionWord": "点评分布"
+      "readDistributionWord": "点评分布",
+      "upgrade_info": {
+        "latest_version": "1.0.7",
+        "current_version": "1.0.6",
+        "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+        "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
+      }
     }
   ],
   "notesByBook": {
@@ -7882,6 +7930,12 @@
               "#ff8c51"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -8058,6 +8112,12 @@
               "#fd933c"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -8787,6 +8847,12 @@
               "#7cacff"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -9084,6 +9150,12 @@
               "#e6a000"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -9621,6 +9693,12 @@
               "#b6aca5"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -9815,6 +9893,12 @@
               "#8aa9ff"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -10542,6 +10626,12 @@
               "#98B8DD"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -11098,6 +11188,12 @@
               "#98B8DD"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -11609,6 +11705,12 @@
               "#adaeac"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -12025,6 +12127,12 @@
               "#b0adad"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -12201,6 +12309,12 @@
               "#ff8498"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -12395,6 +12509,12 @@
               "#a5afb3"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -12571,6 +12691,12 @@
               "#a6afb3"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -12809,6 +12935,12 @@
               "#a5afb3"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -13073,6 +13205,12 @@
               "#b0adad"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -13549,6 +13687,12 @@
               "#b1adac"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -13770,6 +13914,12 @@
               "#ef9b1d"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -13797,6 +13947,12 @@
               "#98B8DD"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -14199,6 +14355,12 @@
               "#aeaea3"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -14393,6 +14555,12 @@
               "#afada6"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -14470,6 +14638,12 @@
               "#98B8DD"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
@@ -14646,6 +14820,12 @@
               "#00b8ff"
             ]
           }
+        },
+        "upgrade_info": {
+          "latest_version": "1.0.7",
+          "current_version": "1.0.6",
+          "message": "微信读书 Skill 有新版本。本次请求已正常处理，请先使用当前回包完成用户请求；可在本次请求完成后从 upgrade_url 下载最新版，后续请求使用新版本。不要因升级提示重试本次请求",
+          "upgrade_url": "https://cdn.weread.qq.com/skills/weread-skills.zip"
         }
       },
       "thoughts": {
