@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-18T12:41:57Z",
+  "updatedAt": "2026-12-18T21:57:55Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -2846,8 +2846,8 @@
       }
     ],
     "registTime": 1645667800,
-    "compare": -0.8717476886703022,
-    "dayAverageReadTime": 127,
+    "compare": -0.8784978103192338,
+    "dayAverageReadTime": 121,
     "baseTime": 1796054400,
     "totalReadTime": 2300,
     "preferBooks": [
@@ -3837,7 +3837,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5120006,
+        "users": 5120390,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3854,7 +3854,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6299877,
+        "users": 6300298,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3871,7 +3871,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12083962,
+        "users": 12084473,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4272,7 +4272,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8980人读过"
+        "reason": "仅有8988人读过"
       },
       {
         "type": 8,
@@ -7413,7 +7413,7 @@
         }
       ],
       "registTime": 1645667800,
-      "dayAverageReadTime": 530,
+      "dayAverageReadTime": 528,
       "baseTime": 1767196800,
       "totalReadTime": 186719,
       "preferBooks": [
