@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-19T17:01:59Z",
+  "updatedAt": "2026-12-19T21:15:51Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -2752,7 +2752,7 @@
         "parentCategoryId": 1100000,
         "parentCategoryTitle": "经济理财",
         "val": 100,
-        "readingTime": 2300,
+        "readingTime": 2435,
         "readingCount": 1,
         "categoryType": 0
       },
@@ -3533,7 +3533,7 @@
         "parentCategoryId": 1100000,
         "parentCategoryTitle": "经济理财",
         "val": 33,
-        "readingTime": 25153,
+        "readingTime": 25288,
         "readingCount": 2,
         "categoryType": 0
       },
@@ -3604,7 +3604,7 @@
       5713,
       7960,
       8685,
-      21244,
+      21379,
       9506,
       15147,
       10145,
@@ -3842,7 +3842,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5121372,
+        "users": 5121456,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3859,7 +3859,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6301383,
+        "users": 6301494,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3876,7 +3876,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12085742,
+        "users": 12085849,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4277,7 +4277,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有8998人读过"
+        "reason": "仅有8999人读过"
       },
       {
         "type": 8,
@@ -7144,7 +7144,7 @@
           "parentCategoryId": 1100000,
           "parentCategoryTitle": "经济理财",
           "val": 33,
-          "readingTime": 25153,
+          "readingTime": 25288,
           "readingCount": 2,
           "categoryType": 0
         },
