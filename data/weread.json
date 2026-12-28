@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-28T06:24:49Z",
+  "updatedAt": "2026-12-28T22:25:40Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -2851,8 +2851,8 @@
       }
     ],
     "registTime": 1645667800,
-    "compare": -0.9127127514661392,
-    "dayAverageReadTime": 86,
+    "compare": -0.9157226565879962,
+    "dayAverageReadTime": 83,
     "baseTime": 1796054400,
     "totalReadTime": 2435,
     "preferBooks": [
@@ -3842,7 +3842,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5130939,
+        "users": 5131844,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3859,7 +3859,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6312574,
+        "users": 6313587,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3876,7 +3876,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12099400,
+        "users": 12100613,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4277,7 +4277,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有9111人读过"
+        "reason": "仅有9121人读过"
       },
       {
         "type": 8,
@@ -7327,16 +7327,6 @@
         {
           "count": 1,
           "copyrightInfo": {
-            "name": "磨铁数盟",
-            "userVid": 351681843,
-            "role": 2,
-            "avatar": "https://res.weread.qq.com/wravatar/WV0017-cUI0kK2KX6ntOCxNQl7Jnb9/0",
-            "cpType": 0
-          }
-        },
-        {
-          "count": 1,
-          "copyrightInfo": {
             "name": "上海译文出版社",
             "userVid": 331381138,
             "role": 2,
@@ -7361,6 +7351,16 @@
             "userVid": 519906148,
             "role": 2,
             "avatar": "https://res.weread.qq.com/wravatar/WV0023-6o4qlrX1GOUSUkwv_332fd2/0",
+            "cpType": 0
+          }
+        },
+        {
+          "count": 1,
+          "copyrightInfo": {
+            "name": "磨铁数盟",
+            "userVid": 351681843,
+            "role": 2,
+            "avatar": "https://res.weread.qq.com/wravatar/WV0017-cUI0kK2KX6ntOCxNQl7Jnb9/0",
             "cpType": 0
           }
         }
@@ -7419,7 +7419,7 @@
       ],
       "registTime": 1645667800,
       "readDistributionWord": "点评分布",
-      "dayAverageReadTime": 516,
+      "dayAverageReadTime": 514,
       "baseTime": 1767196800,
       "totalReadTime": 186854,
       "preferBooks": [
