@@ -1,10 +1,466 @@
 {
   "status": "ready",
   "normalizationVersion": 3,
-  "updatedAt": "2026-12-30T09:37:24.736Z",
+  "updatedAt": "2026-12-31T09:38:05.578Z",
   "privacy": "Public summary only. API keys, notes, heart-rate data and source identifiers are excluded.",
   "training": {
     "sessions": [
+      {
+        "date": "2026-12-30",
+        "title": "高强度间歇训练",
+        "start": 1798645320880,
+        "durationMinutes": 33,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 162,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "高强度间歇训练",
+        "start": 1798631460990,
+        "durationMinutes": 63,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 769,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "title": "高强度间歇训练",
+        "start": 1798546131655,
+        "durationMinutes": 45,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 689,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "title": "高强度间歇训练",
+        "start": 1798457486987,
+        "durationMinutes": 55,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 669,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "title": "跑步",
+        "start": 1798312589923,
+        "durationMinutes": 74,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 892,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Running",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "自行车",
+        "start": 1798242300060,
+        "durationMinutes": 13,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 49,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Cycling",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "跑步",
+        "start": 1798183740130,
+        "durationMinutes": 24,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 184,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Running",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "title": "跑步",
+        "start": 1798023623797,
+        "durationMinutes": 24,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 201,
+        "distance": 2.68,
+        "movements": [
+          {
+            "name": "Running",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "title": "步行",
+        "start": 1797879000970,
+        "durationMinutes": 15,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 73,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Walking",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "title": "高强度间歇训练",
+        "start": 1797873750768,
+        "durationMinutes": 56,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 829,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "title": "自行车",
+        "start": 1797806520280,
+        "durationMinutes": 15,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 26,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Cycling",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "title": "自行车",
+        "start": 1797677400200,
+        "durationMinutes": 41,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 207,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Cycling",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "自行车",
+        "start": 1797545100190,
+        "durationMinutes": 21,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 64,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Cycling",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "自行车",
+        "start": 1797539580290,
+        "durationMinutes": 30,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 151,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Cycling",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "自行车",
+        "start": 1797509100990,
+        "durationMinutes": 33,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 124,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Cycling",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "其他",
+        "start": 1797502740090,
+        "durationMinutes": 49,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 190,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "AppleHealthWorkout",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "title": "步行",
+        "start": 1797458100240,
+        "durationMinutes": 15,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 38,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Walking",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "title": "步行",
+        "start": 1797190500900,
+        "durationMinutes": 16,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 43,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Walking",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-12",
+        "title": "步行",
+        "start": 1797099840290,
+        "durationMinutes": 13,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 23,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "Walking",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "title": "壁球",
+        "start": 1797018360460,
+        "durationMinutes": 13,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 70,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "AppleHealthWorkout",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "title": "壁球",
+        "start": 1797014220530,
+        "durationMinutes": 40,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 170,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "AppleHealthWorkout",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "其他",
+        "start": 1796846040050,
+        "durationMinutes": 17,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 66,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "AppleHealthWorkout",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "title": "高强度间歇训练",
+        "start": 1796813631199,
+        "durationMinutes": 47,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 699,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "壁球",
+        "start": 1796665020730,
+        "durationMinutes": 16,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 63,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "AppleHealthWorkout",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
       {
         "date": "2026-12-07",
         "title": "胸（宽）二头 别弹胸",
@@ -21,6 +477,44 @@
             "totalReps": 32,
             "volumeKg": 1520,
             "maxWeightKg": 50
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "title": "羽毛球",
+        "start": 1796568137605,
+        "durationMinutes": 204,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 1312,
+        "distance": 5.09,
+        "movements": [
+          {
+            "name": "AppleHealthWorkout",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "title": "高强度间歇训练",
+        "start": 1796484619322,
+        "durationMinutes": 96,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 1453,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
           }
         ]
       },
@@ -18472,7 +18966,7 @@
     ],
     "range": {
       "from": "2025-08-07",
-      "to": "2026-12-07"
+      "to": "2026-12-30"
     }
   },
   "body": {
