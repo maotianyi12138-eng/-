@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-31T14:38:25Z",
+  "updatedAt": "2026-12-31T23:35:02Z",
   "shelf": {
     "mp": {
       "show": 1,
@@ -2678,183 +2678,13 @@
     ]
   },
   "monthly": {
-    "readTimes": {
-      "1796140800": 245,
-      "1797091200": 808,
-      "1797177600": 1247,
-      "1797264000": 0,
-      "1797350400": 0,
-      "1797436800": 0,
-      "1797523200": 0,
-      "1797609600": 135
-    },
-    "readDays": 4,
-    "readLongest": [
-      {
-        "book": {
-          "bookId": "3300187091",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0a32050813abaf95g0113cc",
-          "readerLink": "https://weread.qq.com/web/reader/e0a32050813abaf95g0113cc",
-          "title": "贫穷的本质：我们为什么摆脱不了贫穷（全新增订版）",
-          "author": "[美]阿比吉特·班纳吉  [法]埃斯特·迪弗洛",
-          "translator": "景芳",
-          "intro": "他们曾被说成是白人的负担，是弱国劣政的牺牲者。 他们是最底层的10亿人，每天挣扎在贫困线之下。 数万亿美元的援助未能救他们于水火，他们，依然深陷贫穷的陷阱，前路不明…… 他们为什么会贫穷？ 为什么他们吃不饱饭还要买电视？为什么他们的孩子即使上了学也不爱学习？为什么他们放着 免费的健康服务不去享受，却要自己花钱买药？为什么他们能创业却难以守业？为什么大多数人认为 小额信贷、穷人银行没什么效用？15年来，为了弄清为什么会贫穷，贫穷又会导致哪些特定问题，从而不断让穷人陷入无法逃离“贫穷陷阱”的怪圈，两位作者深入五大洲多个国家的穷人世界，调查贫困人群最集中的18个国家和地区，从穷人的日常生活、教育、健康、创业、援助等多个方面，探寻贫穷真正的根源。 同时，本书也对关于贫穷的一些流行观点进行了反思，比如援助越多穷人的依赖性越强、外部援助不起作用等等。他们指出，多年来的扶贫政策大都以失败告终，原因就在于人们对于贫穷的理解不够深刻，好钢没有用在刀刃上。他们通过大量的实例，提出了一些实用性较强的建议，寻找那些经得起检验的扶贫方案，为政策制定者、慈善家、政治家及所有希望天下脱贫的人提供了重要指导。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/86/cpplatform_tpwc2cvkdspkkb5bjpe66r/s_cpplatform_tpwc2cvkdspkkb5bjpe66r1766029213.jpg",
-          "version": 1359265645,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 1048577,
-          "finished": 1,
-          "maxFreeChapter": 5,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 5,
-            "maxfreeChapterUid": 5,
-            "maxfreeChapterRatio": 57
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": 4525313,
-          "publishTime": "2025-11-01 00:00:00",
-          "lastChapterIdx": 21,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 4830,
-          "copyrightChapterUids": [
-            2
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "readTime": 2422,
-        "tags": [
-          "单日阅读最久"
-        ]
-      }
-    ],
-    "preferCategory": [
-      {
-        "categoryId": 1100000,
-        "categoryTitle": "经济理财",
-        "parentCategoryId": 1100000,
-        "parentCategoryTitle": "经济理财",
-        "val": 100,
-        "readingTime": 2435,
-        "readingCount": 1,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 1000000,
-        "categoryTitle": "个人成长",
-        "parentCategoryId": 1000000,
-        "parentCategoryTitle": "个人成长",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 200000,
-        "categoryTitle": "历史",
-        "parentCategoryId": 200000,
-        "parentCategoryTitle": "历史",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 300000,
-        "categoryTitle": "文学",
-        "parentCategoryId": 300000,
-        "parentCategoryTitle": "文学",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 900000,
-        "categoryTitle": "社会文化",
-        "parentCategoryId": 900000,
-        "parentCategoryTitle": "社会文化",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 600000,
-        "categoryTitle": "哲学宗教",
-        "parentCategoryId": 600000,
-        "parentCategoryTitle": "哲学宗教",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 800000,
-        "categoryTitle": "心理",
-        "parentCategoryId": 800000,
-        "parentCategoryTitle": "心理",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      },
-      {
-        "categoryId": 1200000,
-        "categoryTitle": "政治军事",
-        "parentCategoryId": 1200000,
-        "parentCategoryTitle": "政治军事",
-        "val": 0,
-        "readingTime": 0,
-        "readingCount": 0,
-        "categoryType": 0
-      }
-    ],
-    "preferCategoryWord": "偏好阅读经济理财",
-    "readStat": [
-      {
-        "stat": "读过",
-        "counts": "1本",
-        "scheme": "weread://rctView?bundleName=readingRecord&moduleName=RNReadingRecordPage&underneathNavigationBar=1&hideNavigationBar=1&listType=1&style=0&initTabIndex=0"
-      },
-      {
-        "stat": "读完",
-        "counts": "0本",
-        "scheme": ""
-      },
-      {
-        "stat": "阅读",
-        "counts": "4天",
-        "scheme": "weread://dataCenter?showSummary=1"
-      },
-      {
-        "stat": "笔记",
-        "counts": "3条",
-        "scheme": "weread://note?rn=1"
-      }
-    ],
+    "readTimes": {},
+    "readDays": 0,
     "registTime": 1645667800,
-    "compare": -0.921159904550061,
-    "dayAverageReadTime": 78,
-    "baseTime": 1796054400,
-    "totalReadTime": 2435,
+    "compare": -1.0,
+    "dayAverageReadTime": 0,
+    "baseTime": 1798732800,
+    "totalReadTime": 0,
     "preferBooks": [
       {
         "type": 13,
@@ -2886,56 +2716,7 @@
       },
       {
         "type": 6,
-        "title": "最爱经济理财",
-        "bookInfo": {
-          "bookId": "3300187091",
-          "deepLink": "https://weread.qq.com/book-detail?type=1&v=e0a32050813abaf95g0113cc",
-          "readerLink": "https://weread.qq.com/web/reader/e0a32050813abaf95g0113cc",
-          "title": "贫穷的本质：我们为什么摆脱不了贫穷（全新增订版）",
-          "author": "[美]阿比吉特·班纳吉  [法]埃斯特·迪弗洛",
-          "translator": "景芳",
-          "intro": "他们曾被说成是白人的负担，是弱国劣政的牺牲者。 他们是最底层的10亿人，每天挣扎在贫困线之下。 数万亿美元的援助未能救他们于水火，他们，依然深陷贫穷的陷阱，前路不明…… 他们为什么会贫穷？ 为什么他们吃不饱饭还要买电视？为什么他们的孩子即使上了学也不爱学习？为什么他们放着 免费的健康服务不去享受，却要自己花钱买药？为什么他们能创业却难以守业？为什么大多数人认为 小额信贷、穷人银行没什么效用？15年来，为了弄清为什么会贫穷，贫穷又会导致哪些特定问题，从而不断让穷人陷入无法逃离“贫穷陷阱”的怪圈，两位作者深入五大洲多个国家的穷人世界，调查贫困人群最集中的18个国家和地区，从穷人的日常生活、教育、健康、创业、援助等多个方面，探寻贫穷真正的根源。 同时，本书也对关于贫穷的一些流行观点进行了反思，比如援助越多穷人的依赖性越强、外部援助不起作用等等。他们指出，多年来的扶贫政策大都以失败告终，原因就在于人们对于贫穷的理解不够深刻，好钢没有用在刀刃上。他们通过大量的实例，提出了一些实用性较强的建议，寻找那些经得起检验的扶贫方案，为政策制定者、慈善家、政治家及所有希望天下脱贫的人提供了重要指导。",
-          "cover": "https://cdn.weread.qq.com/weread/cover/86/cpplatform_tpwc2cvkdspkkb5bjpe66r/s_cpplatform_tpwc2cvkdspkkb5bjpe66r1766029213.jpg",
-          "version": 1359265645,
-          "format": "epub",
-          "type": 0,
-          "soldout": 0,
-          "bookStatus": 1,
-          "payType": 1048577,
-          "finished": 1,
-          "maxFreeChapter": 5,
-          "maxFreeInfo": {
-            "maxfreeChapterIdx": 5,
-            "maxfreeChapterUid": 5,
-            "maxfreeChapterRatio": 57
-          },
-          "free": 0,
-          "mcardDiscount": 0,
-          "ispub": 1,
-          "extra_type": 5,
-          "cpid": 4525313,
-          "publishTime": "2025-11-01 00:00:00",
-          "lastChapterIdx": 21,
-          "paperBook": {
-            "skuId": ""
-          },
-          "centPrice": 4830,
-          "copyrightChapterUids": [
-            2
-          ],
-          "inStoreBookId": "",
-          "blockSaveImg": 0,
-          "language": "zh-wr",
-          "isTraditionalChinese": false,
-          "hideUpdateTime": false,
-          "isEPUBComics": 0,
-          "isVerticalLayout": 0,
-          "isShowTTS": 1,
-          "selfProduceIncentive": false,
-          "webBookControl": 0,
-          "isAutoDownload": 1
-        },
-        "reason": "阅读了2小时"
+        "title": "最爱品类"
       },
       {
         "type": 2,
@@ -2957,18 +2738,16 @@
     "shareInfo": {
       "title": "",
       "subTitle": "",
-      "totalReadingDay": 4,
-      "hadReadingCount": 1,
+      "totalReadingDay": 0,
+      "hadReadingCount": 0,
       "finishReadingCount": 0,
-      "hadReadingBookIds": [
-        "3300187091"
-      ],
+      "hadReadingBookIds": [],
       "hadReadingAlbumIds": [],
       "finishReadingBookIds": [],
       "finishReadingAlbumIds": [],
       "finishReadingWordCount": 0,
       "readingWordCount": 0,
-      "notesCount": 3,
+      "notesCount": 0,
       "readOverView": []
     },
     "readRecordsWord": "书籍分布",
@@ -2990,7 +2769,8 @@
       "1672502400": 0,
       "1704038400": 0,
       "1735660800": 0,
-      "1767196800": 186854
+      "1767196800": 186854,
+      "1798732800": 0
     },
     "readDays": 124,
     "readLongest": [
@@ -3842,7 +3622,7 @@
         "ctime": 1787635084,
         "atime": 1788465199,
         "rank": 4990168,
-        "users": 5135251,
+        "users": 5135533,
         "hint": "想法发布 10 条",
         "renderItem": "09 / 04",
         "name": "想法发布",
@@ -3859,7 +3639,7 @@
         "subtype": 0,
         "level": 10,
         "ctime": 1792238788,
-        "users": 6317420,
+        "users": 6317737,
         "new": 1,
         "hint": "读完 10 本书籍",
         "renderItem": "No. 0000",
@@ -3876,7 +3656,7 @@
         "subtype": 0,
         "level": 100,
         "ctime": 1792869297,
-        "users": 12105321,
+        "users": 12105680,
         "new": 1,
         "hint": "阅读 100 天",
         "renderItem": "No. 0000",
@@ -4277,7 +4057,7 @@
           "webBookControl": 0,
           "isAutoDownload": 1
         },
-        "reason": "仅有9164人读过"
+        "reason": "仅有9171人读过"
       },
       {
         "type": 8,
