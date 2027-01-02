@@ -1,10 +1,48 @@
 {
   "status": "ready",
   "normalizationVersion": 3,
-  "updatedAt": "2027-01-01T09:56:49.570Z",
+  "updatedAt": "2027-01-02T09:23:00.930Z",
   "privacy": "Public summary only. API keys, notes, heart-rate data and source identifiers are excluded.",
   "training": {
     "sessions": [
+      {
+        "date": "2027-01-01",
+        "title": "攀岩",
+        "start": 1798821300600,
+        "durationMinutes": 16,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 58,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "AppleHealthWorkout",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "title": "高强度间歇训练",
+        "start": 1798721550792,
+        "durationMinutes": 64,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 943,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
       {
         "date": "2026-12-30",
         "title": "高强度间歇训练",
@@ -13,6 +51,25 @@
         "setCount": 1,
         "volumeKg": 0,
         "calories": 162,
+        "distance": 0,
+        "movements": [
+          {
+            "name": "HighIntensityIntervalTraining",
+            "setCount": 1,
+            "totalReps": 0,
+            "volumeKg": 0,
+            "maxWeightKg": 0
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "高强度间歇训练",
+        "start": 1798632877877,
+        "durationMinutes": 40,
+        "setCount": 1,
+        "volumeKg": 0,
+        "calories": 675,
         "distance": 0,
         "movements": [
           {
@@ -18966,7 +19023,7 @@
     ],
     "range": {
       "from": "2025-08-07",
-      "to": "2026-12-30"
+      "to": "2027-01-01"
     }
   },
   "body": {
